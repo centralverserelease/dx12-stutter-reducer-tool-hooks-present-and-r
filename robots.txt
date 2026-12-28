@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://centralverserelease.github.io/dx12-stutter-reducer-tool-hooks-present-and-r/sitemap.xml
